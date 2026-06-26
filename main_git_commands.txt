@@ -37,3 +37,172 @@ Afte That Open Git Bash and make your git move to your files using commands (cd)
 
 eg :  cd C:\file\path
 
+
+git init 
+
+This command will create a initialzie folder to your files 
+basically starting the version 
+
+
+git add file.name
+
+This command will track the specific file 
+
+
+git rm -- cached file.name
+
+This will untrack your the specific file 
+
+
+...
+Now if u want a file which is just very specific or private ... u don't want let other see it 
+you can use specific commands and files like .gitignore
+
+create a file .gitignore 
+
+now open this file in any text editor or anything ..
+Then use command ;
+
+#ignore all.txt files 
+*.txt
+
+As now u can see in your code editor or anything like git bash with command 'git status' u'll see no longer there is file which u have been ignored...
+
+
+Now what if i want to track all of my files ?
+
+git add --all 
+or
+git add --A
+or
+git add .
+
+Now u'll check all of these files are in the staging enviorment but u need to commit them.
+
+
+git commit -m  "Any message"
+
+Congratulations u just commited your first ones...
+
+now if u change a file using text editor u'll simpily need to put git status to see what happend ...
+
+
+and if u want to see any of those changes u put the command 
+
+git diff
+
+Now if u satisfied all u need to do is commit this file ...
+by doing ;
+
+git add file.name
+
+Then it entres in staging where file is sit and ready to be commit
+
+
+Now suppose u want to remove this file from staging part....
+
+git restore --staged file.name
+
+Now u're files are in working place but u actually want to commit them...
+
+
+git commit -a -m "ANy message"
+
+
+okay now suppose u want to remove a file 
+
+git rm "secret recipe.htm
+
+No u want that file back
+
+git rm "secret recipe.htm
+
+
+okay now what if u want to change the name of a file?
+
+git mv "old file name" "new file name"
+
+
+What if u have to review all of your files or commits u have made....
+
+git log 
+
+Nice um?
+
+but kinda messyy
+
+git log --oneline
+
+
+Now what if u want to go back and ammends soem text?
+
+git commit -m "any message" --ammend 
+
+
+Now u can see every commit u have made;
+but what if u want to see what changes actually maded
+
+git log -p
+
+Now if u want to go back to the previous commits?
+
+git reset (name of the id )
+
+
+You also have option to modify whata apperas in the commit history 
+
+git rebase -i --root
+
+
+
+Now Some github or new concepts 
+
+to create new branch 
+
+git branch (branch name)
+
+to check branch is created 
+
+git branch 
+
+
+To switch from one branch to other 
+
+git switch (branch name)
+
+afer making chnage in the notepad and savig it and then doing commits switch to main 
+
+then merge the branches
+
+git merege -m "any msg" from the branch (new ones)
+ 
+
+To delete a branch 
+
+git branch -d (branch name)
+
+
+Merege Conflicts 
+
+how it works?
+
+git switch -c UpdateText 
+
+this will create a new branch and will switched to new ones  after that commit with both branchs so that the merge conflict can finaly happen...
+
+
+then merge the branches using the commands 
+
+git merge (file name)
+
+Now prolly the git must responds with Conflict
+and when you open your file exploreer u'll see the confilcts in the file directlyy the head for the mains and the the bootom for the new branchs ...
+
+
+And Now to resolve merge conflicts 
+make sure to delete on of those portions of the file which got the mereg conflict.. (in the notepad )
+
+then  make sure to save that file and came to git bash again and then make the commit 
+
+git commit -a -m "any msg"
+
