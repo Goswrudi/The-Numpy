@@ -1,0 +1,39 @@
+I rudransh goswami creating a 10/10 cheat sheet of git commands which wil helpful for evrey begnieer who struggles in SCM/Version Control....
+
+Starting with basics :
+
+for windows u must have at least a terminal I'm using git bash u can also use powershell , command prompt aka CMD , or maybe third party etc.....
+
+--- xxx ----
+
+
+git config --help 
+
+This is the one and only helpful command which will going to show u evry { (GIT) Command} used in github and it's use....
+
+
+git config --global user.name 'username'
+
+This command is the building block command u'll  learning while doing version control... suppose u and your team is working on very big poject and u commited a change ! but git needs the other staf u maked this commit so replace 'username' with your actual name , So you're staf members will understand u make commits thier....
+
+And now suppose you're staf or any other liked or disliked your commits and they wanted to contact u but u're firm or the organisiation u working for dosn't reavel any personal information.... SO what u do?
+
+
+git config --global user.email 'example@example.com'
+
+This command will also show u're staf your contact information...
+
+
+clear 
+
+This command clear evreything on your terminal ...
+
+# Your first repo
+
+So, the files u want to track.. open them in file explorer and then markdown their address....
+
+Afte That Open Git Bash and make your git move to your files using commands (cd)
+
+
+eg :  cd C:\file\path
+
